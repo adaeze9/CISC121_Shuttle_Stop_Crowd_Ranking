@@ -87,8 +87,8 @@ The main files are `app.py` (interface, validation and charts), `merge_sort.py` 
 
 ## Render Link
 
-- Live application: [add deployed Render URL here]
-- GitHub repository: [add GitHub URL here]
+- Live application: https://cisc121-shuttle-stop-crowd-ranking.onrender.com
+- GitHub repository: https://github.com/adaeze9/CISC121_Shuttle_Stop_Crowd_Ranking
 
 ## Testing & Verification
 
