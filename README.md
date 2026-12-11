@@ -85,9 +85,9 @@ Tested locally using Python 3.14.2 on macOS, Gradio 6.33.0 and Matplotlib 3.11.2
 
 The main files are `app.py` (interface, validation and charts), `merge_sort.py` (sorting and snapshots), `requirements.txt` (dependencies) and `screenshots/` (testing evidence).
 
-## Render Link
+## Project Links
 
-- Live application: https://cisc121-shuttle-stop-crowd-ranking.onrender.com
+- Render link: https://cisc121-shuttle-stop-crowd-ranking.onrender.com
 - GitHub repository: https://github.com/adaeze9/CISC121_Shuttle_Stop_Crowd_Ranking
 
 ## Testing & Verification
